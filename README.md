@@ -1,10 +1,6 @@
 # jgossip
 
-A minimal peer-to-peer gossip protocol implementation in Java using UDP.
-
-## Overview
-
-`jgossip` simulates a distributed cluster where nodes periodically exchange heartbeat messages to discover and monitor peers. Each node maintains a local view of the cluster and marks peers as **ALIVE** or **DEAD** based on the last time they were seen.
+simulates a distributed cluster where nodes periodically exchange heartbeat messages to discover and monitor peers. Each node maintains a local view of the cluster and marks peers as **ALIVE** or **DEAD** based on the last time they were seen.
 
 ## How It Works
 
@@ -36,9 +32,9 @@ A minimal peer-to-peer gossip protocol implementation in Java using UDP.
    - Time since last heartbeat
    - Current status (**ALIVE** / **DEAD**)
 
-## Start multiple nodes
+## How to run it
 
-Run each command in separate terminals:
+to start multiple nodes run each command in separate terminal:
 
 ```bash
 ./mvnw clean compile exec:java -Dport="8000" -q
